@@ -11,5 +11,5 @@ no_confirm_changeset = true
 
 [prod.deploy.parameters]
 stack_name = "recipekeeper-prod"
-parameter_overrides = "Env=prod FunctionName=recipekeeper-auth-prod AppName=recipekeeer DeployPrefType=Canary10Percent5Minutes"
+parameter_overrides = "Env=prod FunctionName=recipekeeper-auth-prod AppName=recipekeeper DeployPrefType=Canary10Percent5Minutes"
 no_confirm_changeset = true
